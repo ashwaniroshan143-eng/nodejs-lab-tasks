@@ -1,0 +1,1 @@
+console.log("NPM Project is running 🚀");

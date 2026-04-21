@@ -1,0 +1,36 @@
+1. Create Project Folder
+mkdir npm-project
+cd npm-project
+⚙️ 2. Initialize NPM
+npm init -y
+
+👉 This creates package.json
+
+📄 3. Check package.json
+
+You’ll see something like:
+
+{
+  "name": "npm-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
+📝 4. Add Start Script
+
+👉 Update package.json like this:
+
+{
+  "name": "npm-project",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
+📁 5. Create app.js
+console.log("NPM Project is running 🚀");
+▶️ 6. Run Project
+npm start
